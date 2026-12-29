@@ -1,0 +1,4 @@
+# Enforce clean line endings and linguist purity
+* text=auto eol=lf
+*.md linguist-documentation
+tests/fixtures/** linguist-detectable=false
